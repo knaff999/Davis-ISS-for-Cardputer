@@ -1,2 +1,2 @@
 
-Reads from a Davis ISS from a Cardputer with a CC1101
+Reads from a Davis ISS to a Cardputer with a CC1101
